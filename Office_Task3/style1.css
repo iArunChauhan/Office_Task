@@ -29,6 +29,30 @@ body {
   text-decoration: none;
   color: black;
 }
+.right-menu-1{
+
+ display:flex;
+ gap:2rem;
+
+}
+.right-menu-11{
+
+  display: flex;
+  gap: 2rem;
+
+}
+.right-menu-11>a{
+
+  text-decoration:none;
+  color: black;
+
+}
+.icons{
+
+  display: flex;
+  gap: 2rem;
+
+}
 
 .shop-section {
   display: flex;
@@ -105,33 +129,78 @@ body {
 
 
 
-@media (max-width: 900px) {
-  .shop-section {
+@media (max-width: 992px) {
+  .header-1,
+  .right-menu-1 {
     flex-direction: column;
+    align-items: center;
+    gap: 15px;
   }
 
-  .sidebar,
-  .products {
-    width: 100%;
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
   }
 
-  .product-card {
-    width: 45%;
+  .right-menu-11 {
+    display: flex;
+    gap: 15px;
   }
 }
 
-@media (max-width: 500px) {
-  .product-card {
-    width: 100%;
+
+@media (max-width: 768px) {
+  .header {
+    padding: 10px;
   }
 
-  .header {
+  .header-1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo img {
+    width: 120px;
+    height: auto;
+  }
+
+  .menu {
     flex-direction: column;
     gap: 10px;
   }
 
-  .footer {
+  .right-menu-1 {
     flex-direction: column;
-    text-align: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .icons {
+    display: flex;
+    gap: 15px;
   }
 }
+
+
+@media (max-width: 480px) {
+  .menu a,
+  .right-menu-11 a {
+    font-size: 14px;
+  }
+
+  .icons span {
+    font-size: 14px;
+  }
+
+  .account-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .logo img {
+    width: 110px;
+  }
+}
+

@@ -419,12 +419,7 @@ h3 {
   
   cursor: pointer;
 }
-.logo-section{
-   
-  
-  
 
-}
 .slider-logo{
 
   display: flex;
@@ -614,9 +609,202 @@ h3 {
 
 
 
-@media (max-width: 800px) {
+/* ----- Contact Section --------  */
+.main-header1{
+  height:60vh;
+  width: 100%;
+  
+}
+.contact-header-section1{
+
+  height:100%;
+  width:100%;
+  background-image:url('/images/contact-img.png');
+  background-position:center;
+  background-size:cover;
+  position: relative;
+
+}
+.contact-header-section1::before{
+      height:100%;
+      width:100%;
+      content: "";
+      top:0;
+      left:0;
+      position: absolute;
+
+      background-color:rgba(0, 0, 0, 0.4);
+      z-index: 1;
+
+}
+.contact-us{
+
+  display: flex;
+
+  align-items: center;
+  
+
+  justify-content: center;
+
+}
+.contact-us>h1{
+   z-index:2;
+   color: white;
+   font-size:4rem;
+  padding-top:6rem;
+
+}
+
+.helps {
+    text-align: center;
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.help h1 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
 
 
+.help-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.help-card{
+
+    display: flex;
+    gap: 2rem;
+ 
+    padding: 25px 20px;
+
+
+}
+
+.help-card-2{
+    background: #fff;
+      border-radius: 10px;
+      padding:2rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
+}
+.help-card h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.help-card p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.contact-link {
+    color: #007bff;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.strengers{
+   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:4rem;
+  gap:2rem;
+
+}
+
+.strengers-message{
+   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:2rem;
+
+}
+.send-message{
+   
+   padding-block:4rem;
+   padding-inline:4rem;
+   background-color:whitesmoke;
+ 
+}
+.input-field{
+
+   padding-right:8rem;
+   padding-left:1rem;
+
+   padding-block:0.5rem;
+
+}
+.text-area{
+
+  height:30vh;
+
+}
+.button-1{
+  
+  padding-block:0.8rem;
+  padding-inline:1.6rem;
+  border: none;
+  color: white;
+  background-color: #0075be;
+}
+
+
+
+
+
+
+/* -----End Contact  Section --------  */
+
+
+
+@media (max-width: 992px) {
+
+   .header {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  
+  .header-1 {
+    display: flex;
+    
+    gap: 10px;
+  }
+
+  
+  .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .right-menu {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+ 
+
+  .right-menu span svg {
+    height: 20px;
+    width: 20px;
+  }
   .layout-wrapper {
 
     flex-direction: column;
@@ -661,10 +849,6 @@ h3 {
   .home-logo{
 
     width:100%;
-
-  }
-  .home-logo:hover{
-
 
   }
 
@@ -762,5 +946,6 @@ h3 {
     justify-content: center;
     
   }
+  
 }
 
